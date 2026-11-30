@@ -18,6 +18,30 @@ Após uma misteriosa infecção transformar grande parte da população em zumbi
 
 **Objetivo:** atravessar o cenário da esquerda para a direita, sobreviver aos ataques e derrotar a horda final de zumbis para alcançar o refúgio.
 
+## 🕹️ Controles
+
+| Ação | Comando |
+|---|---|
+| Mover | Setas, WASD ou joystick |
+| Atirar | Botão esquerdo do mouse (mira no cursor), Espaço ou Ctrl/botão do joystick (atira para onde o personagem olha) |
+
+## 🧟 Inimigos
+
+| Tipo | Vida | Velocidade | Dano | Pontos |
+|---|---:|---:|---:|---:|
+| Andarilho | 3 | 0,8 | 5 | 10 |
+| Turista Infectado (surge de becos) | 5 | 2,2 | 8 | 20 |
+| Trabalhador Rural Infectado | 12 | 1,2 | 15 | 40 |
+
+A horda final aparece quando o jogador chega ao abrigo. O helicóptero só é liberado depois que todos os zumbis da horda forem eliminados.
+
+## 🏆 Pontuação, vitória e derrota
+
+- Zumbi eliminado: pontos conforme a tabela acima.
+- Munição ou kit médico coletado: 5 pontos.
+- Vitória (entrar no helicóptero): 500 pontos + 2 por segundo restante + 3 por ponto de vida restante.
+- Derrota: vida chega a zero ou o tempo (5 minutos) se esgota.
+
 ## 🛠️ Tecnologias
 
 - **Engine:** Unity 2022.3.27f1 ou 6000.3.0f1
